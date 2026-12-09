@@ -1,0 +1,9 @@
+1. Auf https://supabase.com/dashboard ein eigenes Projekt erstellen.
+2. Im SQL Editor den Inhalt von supabase_setup.sql EINMAL ausführen.
+3. In Authentication > Providers E-Mail/Passwort aktivieren.
+4. In der App Cloud einrichten öffnen, Projekt-URL und Publishable Key eintragen (NIEMALS service_role/secret Key).
+5. Registrieren, E-Mail bestätigen, danach anmelden.
+6. Vorher JSON-Backup exportieren. Auf dem Hauptgerät "Lokale Rezepte in Cloud übernehmen" drücken.
+7. Auf weiteren Geräten mit gleichem Konto anmelden und "Cloud laden" wählen.
+8. Beim Öffnen der App auf jedem Gerät "Cloud laden" wählen, um Änderungen anderer Geräte abzurufen. Online-Änderungen werden sofort hochgeladen.
+WICHTIG: Dies ist eine einfache Online-Synchronisierung ohne Konfliktauflösung. Nicht gleichzeitig offline auf mehreren Geräten bearbeiten. Bilder werden als Teil der Rezeptdaten übertragen; große Bilder können die Datenbank belasten. Kein automatischer Hintergrundabgleich. Regelmäßig JSON-Backups erstellen.
